@@ -1,0 +1,28 @@
+{
+  "name": "nutriusterm",
+  "displayName": "nutriusterm",
+  "description": "Pastel rose and sage Nutriusterm themes.",
+  "version": "0.4.5",
+  "publisher": "gokay-local",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Nutriusterm Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/nutriusterm-color-theme.json"
+      },
+      {
+        "label": "Nutriusterm Light",
+        "uiTheme": "vs",
+        "path": "./themes/nutriusterm-light-color-theme.json"
+      }
+    ]
+  }
+}
